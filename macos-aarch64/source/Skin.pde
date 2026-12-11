@@ -1,0 +1,3 @@
+interface Skin {
+  void display(); 
+}
